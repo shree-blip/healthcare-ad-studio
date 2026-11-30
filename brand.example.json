@@ -16,5 +16,12 @@
     "family_ttc": "/System/Library/Fonts/Avenir Next.ttc",
     "symbols": "/System/Library/Fonts/Apple Symbols.ttf",
     "fallback_bold": "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
+  },
+  "voice": {
+    "_note": "Used for new-script / repurposing ads (see docs/repurposing.md). A recorded or cloned voice of YOUR OWN staff member, WITH that person's written consent. Never use anyone else's voice. Set this up once, at project setup.",
+    "provider": "none",
+    "voice_id": "",
+    "consent_on_file": false,
+    "natural_speed_only": true
   }
 }

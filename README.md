@@ -79,8 +79,18 @@ python3 scripts/render.py render_4x5.json
 python3 scripts/make_static_ads.py examples/statics.example.json
 ```
 
-See [`docs/`](docs/) for the full recipe: **compliance rules**, **face-safe placement**, the
-**dynamic edit** standard, and the **static ad** system. Example configs are in [`examples/`](examples/).
+See [`docs/`](docs/) for the full recipe: **compliance rules** (+ a **weekly policy refresh**),
+**face-safe placement**, the **dynamic edit** standard, the **static ad** system, and
+**repurposing / new-script ads**. Example configs are in [`examples/`](examples/).
+
+## Repurposing & new-script ads
+Have a new idea or script? The toolkit **reuses your existing footage** to make a brand-new ad:
+write a compliant script → generate the voiceover in **your own staff voice** (configured once in
+`brand.json`, with that person's written consent — never anyone else's) → gather any missing **real**
+footage (facility inside/out, product b-roll, staff talking-head) → assemble one video on the new
+script. **No AI-generated footage** — everything is real; the one narrow exception is a short,
+artifact-free lip-sync clip of the real speaker when the story truly needs it. See
+[`docs/repurposing.md`](docs/repurposing.md).
 
 ## Pipeline
 
