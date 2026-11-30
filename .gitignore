@@ -1,0 +1,26 @@
+# your real brand + assets (keep them out of the public repo)
+brand.json
+assets/logo.png
+assets/logo-*.png
+
+# source footage, stills, and renders
+*.mov
+*.mp4
+*.wav
+*.mp3
+stills/
+input/
+out/
+output/
+track*/
+endcard*/
+*.jpg
+!assets/logo.example.png
+!docs/*.jpg
+
+# python / env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,14 @@
+{
+  "src": "input/clinic.mov",
+  "segments": [[0, 15.22], [29.2, 31.2], [37.2, 38.4]],
+  "speed": { "3": 1.4 },
+  "topcrop": [],
+  "crop": null,
+  "track": "track_9x16/f%05d.png",
+  "endcard": "endcard_9x16/e%05d.png",
+  "cover": "out/thumbnail_9x16.jpg",
+  "audio": "out/audio.wav",
+  "out": "out/Ad_9x16.mp4",
+
+  "_comment_4x5": "for the 4:5 Feed export, set crop to '1080:1350:0:0' and point track/endcard at the 1350-tall versions"
+}

@@ -1,0 +1,22 @@
+{
+  "logo": "../assets/logo.example.png",
+  "colors": { "gold": [255,201,60], "ink": [11,24,16], "band": [9,38,24] },
+  "out_4x5": "out/4x5",
+  "out_9x16": "out/9x16",
+  "posters": [
+    {
+      "src": "stills/consult.jpg", "out": "Consult", "kind": "consult",
+      "lines": ["Tired of", "one-size-fits-all", "plans?"], "emph": ["plans"],
+      "cx45": 735, "cy45": 300, "maxw45": 470, "hi45": 66
+    },
+    {
+      "src": "stills/closeup.jpg", "out": "Closeup", "kind": "close",
+      "lines": ["Book your", "free consult"], "emph": ["free"],
+      "sub": "With a board-certified provider", "maxw45": 880, "bot45": 1200
+    },
+    {
+      "src": "stills/portrait.jpg", "out": "Portrait", "kind": "close",
+      "lines": null
+    }
+  ]
+}
