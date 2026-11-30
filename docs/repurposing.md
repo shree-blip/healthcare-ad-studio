@@ -10,9 +10,15 @@ Treat these as repurposing requests and run the steps below: "repurpose this", "
 footage", "turn this into a video about X", "cut a clip out of the existing video and reuse it",
 "here's a new script/idea — make the video".
 
+## 0. Research first
+Before writing or correcting a script, run [`research-and-funnel.md`](research-and-funnel.md): scrape
+the clinic's **website / real services** (ask for the site if you can't find it) and audit their
+**currently-running ads** in the Meta Ad Library, so the new creative is grounded in their real brand
+and aimed at a **funnel gap** (e.g. their ads are all top-of-funnel → propose mid-/bottom-funnel).
+
 ## 1. Script
-Use the user's script, or write a short compliant one yourself (hook → process/experience → soft
-booking CTA, 15–30 s). Keep every line inside [`compliance.md`](compliance.md).
+Use the user's script, or write a short compliant, funnel-stage-matched one yourself (hook →
+process/experience → soft booking CTA, 15–30 s). Keep every line inside [`compliance.md`](compliance.md).
 
 ## 2. Voice — generate it (your own staff voice)
 - The voiceover is your project's **own configured voice** — a **recorded or cloned voice of your

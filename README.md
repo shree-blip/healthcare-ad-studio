@@ -80,8 +80,9 @@ python3 scripts/make_static_ads.py examples/statics.example.json
 ```
 
 See [`docs/`](docs/) for the full recipe: **compliance rules** (+ a **weekly policy refresh**),
-**face-safe placement**, the **dynamic edit** standard, the **static ad** system, and
-**repurposing / new-script ads**. Example configs are in [`examples/`](examples/).
+**face-safe placement**, the **dynamic edit** standard, the **static ad** system,
+**repurposing / new-script ads**, and **research & funnel strategy** (brand scrape + Meta Ad
+Library audit before any script). Example configs are in [`examples/`](examples/).
 
 ## Repurposing & new-script ads
 Have a new idea or script? The toolkit **reuses your existing footage** to make a brand-new ad:
