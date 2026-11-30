@@ -51,6 +51,15 @@ the funnel (and vice-versa). Always map a new idea/script to one stage.
 Then hand the chosen script to the repurposing / edit flow ([`repurposing.md`](repurposing.md),
 [`dynamic-edit.md`](dynamic-edit.md)).
 
+## 5. Feedback loop — learn from every correction
+Every correction the user makes (a weak hook, a shot to drop, a caption, a static) and every
+**test / performance result** (cost-per-lead, lead-to-booking, which variant won) is a learning —
+**capture it, tag it to its funnel stage (TOF / MOF / BOF), and apply it forward.** Keep a short
+per-project **learnings log** ([`LEARNINGS.example.md`](../LEARNINGS.example.md)): *what* changed,
+*why*, *which stage*. Over time this becomes the clinic's own playbook — the hooks, angles, formats
+and CTAs that win at each stage — so each new creative starts smarter and **never repeats a corrected
+mistake.** Don't just fix the one instance; update the playbook.
+
 ## Sources
 - Med spa funnel (awareness→consideration→conversion), education at the top: https://www.phorest.com/us/blog/marketing-a-med-spa-strategies-to-work-the-funnel
 - Medspa Facebook ads, review limits, patient-story + clinician-VO creative: https://graphed.com/blog/facebook-ads-for-medical-spas · https://www.americanmedspa.org/news/turn-likes-into-leads-how-to-use-facebook-and-instagram-to-generate-new-clients/

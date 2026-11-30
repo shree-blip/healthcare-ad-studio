@@ -1,5 +1,6 @@
-# your real brand + assets (keep them out of the public repo)
+# your real brand + assets + per-project learnings (keep them out of the public repo)
 brand.json
+LEARNINGS.md
 assets/logo.png
 assets/logo-*.png
 
