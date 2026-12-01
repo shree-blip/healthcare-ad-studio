@@ -125,6 +125,43 @@ That calls `face_place.py`, `gen_caption_track.py`, `gen_endcard.py`, `build_aud
 
 **Optional agency export** (separate command, separate file). `python3 scripts/sample_pipeline.py` builds a short synthetic file and a QA report. It is not what `scripts/render.py` does.
 
+## Clinic footage folders
+
+Each clinic’s videos stay on that computer, in a folder on the Desktop. The tool does not sign in to Google Drive. Download the Drive folder as a zip, then let the tool unpack it locally. `scripts/render.py` does not read these folders.
+
+```bash
+python3 scripts/footage_library.py setup
+```
+
+That creates `Desktop/Healthcare-Ad-Studio/` with one tree per clinic:
+
+```
+Desktop/Healthcare-Ad-Studio/
+  Irving-Health-and-Wellness/
+    raw/  working/  exports/  cleared.json  deny.json
+  Naperville-Health-and-Wellness/
+    raw/  working/  exports/  cleared.json  deny.json
+```
+
+On a Mac that is the Desktop in your home folder. On Windows it is the Desktop for your user (including OneDrive’s Desktop when that is the one that exists). On Linux it is `~/Desktop`, or `XDG_DESKTOP_DIR` when that is set. Set `STUDIO_WORKSPACE` if the folder should live somewhere else.
+
+**What the team does**
+
+1. In Google Drive, download that clinic’s footage folder as a zip. Do not mix two clinics in one zip.
+2. Put the zip in that clinic’s `raw` folder. Irving zips go only in `Irving-Health-and-Wellness/raw`. Naperville zips go only in `Naperville-Health-and-Wellness/raw`.
+3. Run `python3 scripts/footage_library.py index --clinic naperville` (or `irving`). The tool unpacks videos from the zip into `raw`, skips other files, and skips anything that would write outside `raw`. The zip stays where you put it. Nothing already in `raw` is edited or deleted.
+4. The index lists each clip’s name, length, shape, and a topic guessed from the file name. Picks for a script come from that clinic only.
+5. Watch each clip for a patient’s face or any identifiable client. Until you add the file name to that clinic’s `cleared.json`, it is not cleared and a final export of those picks will stop and warn you. `scripts/render.py` is not part of that stop.
+6. Finished files belong in `exports/`. Scratch files belong in `working/`. Do not tidy by deleting the originals in `raw`.
+
+**Naperville deny list.** New setups write `Botox 101.mov` and `Myth Monday Botox.mov` into Naperville’s `deny.json`. Those files are indexed and then refused. Irving’s deny list starts empty. You can add names in the JSON file.
+
+**Higgsfield.** A file with Higgsfield in the name is treated as raw output, not a finished clip, even if someone marks it cleared.
+
+**Irving.** There is no shared Drive folder for Irving yet. The Irving tree is still created so the team has a place to drop a zip when one exists. Until then, use a file you already have, the same as before.
+
+Drive sign-in is not required for this path. A service-account connection was not added.
+
 **Shared link, on your own computer:**
 
 ```bash

@@ -18,6 +18,16 @@ def export_blocked(config, compliance):
 
 
 def render_project(config, workdir=None):
+    if config.get("require_clearance"):
+        from studio.footage_library import clearance_blockers
+        blockers = clearance_blockers(config.get("library_clips") or [])
+        if blockers:
+            return {
+                "rendered": False,
+                "blocked": True,
+                "blockers": blockers,
+                "note": "Final export needs every chosen clip cleared in that clinic's cleared.json. scripts/render.py does not use this check.",
+            }
     package = dict(config.get("creative") or {})
     onboard = config.get("onboarding") or {}
     for key in ("footage", "voice"):
