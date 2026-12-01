@@ -79,6 +79,8 @@ python3 scripts/render.py render_4x5.json
 python3 scripts/make_static_ads.py examples/statics.example.json
 ```
 
+The commands above are unchanged. New checks are optional and do not stop `scripts/render.py`.
+
 See [`docs/`](docs/) for the full recipe: **compliance rules** (+ a **weekly policy refresh**),
 **face-safe placement**, the **dynamic edit** standard, the **static ad** system,
 **repurposing / new-script ads**, and **research & funnel strategy** (brand scrape + Meta Ad
@@ -100,6 +102,57 @@ probe → see it (contact sheet) + hear it (transcript) → cut policy violation
 face-aware captions & stickers → voice-synced word-pop → sound design + music/VO →
 end card → export 9:16 & 4:5 → thumbnail/cover → verify every face → static ads
 ```
+
+## Optional checks, a shared link, and deploy
+
+These sit beside the pipeline. They do not replace it.
+
+**Policy check (warns, does not render):**
+
+```bash
+python3 scripts/compliance_gate.py examples/creative.example.json
+```
+
+A failed line prints `FAIL` and still exits 0, so it cannot knock over a render. Add `--strict` only if you want a non-zero exit. The rules the team can edit are in `compliance/rules.json`. Clinic profiles for Irving and Naperville are in `compliance/entities.json`. The reading of Meta, LegitScript, FTC, FDA, and Google, with dates and what was not verified, is in [`docs/compliance-research.md`](docs/compliance-research.md).
+
+**Same sample the old commands already use.** From a checkout with ffmpeg, Pillow, OpenCV, and the usual fonts:
+
+```bash
+python3 scripts/run_legacy_sample.py --out /tmp/legacy-sample
+```
+
+That calls `face_place.py`, `gen_caption_track.py`, `gen_endcard.py`, `build_audio.py`, `gen_thumbnail.py`, `render.py`, and `make_static_ads.py` on a one-second generated clip. `transcribe.py` runs only when `faster-whisper` is installed.
+
+**Optional agency export** (separate command, separate file). `python3 scripts/sample_pipeline.py` builds a short synthetic file and a QA report. It is not what `scripts/render.py` does.
+
+**Shared link, on your own computer:**
+
+```bash
+export STUDIO_ACCESS_TOKEN='choose-a-team-password'
+python3 web/server.py
+```
+
+Open `http://127.0.0.1:8787`. The password is only the environment variable. There is no default.
+
+**Deploy on Vercel, when you are ready.** This repo does not deploy itself.
+
+1. Import the GitHub repo as a Vercel project. Framework preset can stay “Other”.
+2. In project settings, set `STUDIO_ACCESS_TOKEN` to the team password. Do not commit it.
+3. Turn on Vercel Authentication (Deployment Protection) so the link is not public. Password Protection is the extra lock on plans that include it.
+4. `vercel.json` sends every visit to `api/index.py`, which serves the same pages as `web/server.py`.
+
+Teammates open the one link, sign in, pick Irving or Naperville, and review a script. The page does not store footage and it does not run the ffmpeg render.
+
+**Env vars**
+
+| Name | Used for |
+|---|---|
+| `STUDIO_ACCESS_TOKEN` | Team password for the web app. Required. |
+| `BRAND_JSON` | Optional path to a clinic `brand.json` for the existing generators. |
+| `IHWC_PROVIDER_VOICE_ID` | Optional voice id for Irving. Never commit the value. |
+| `NAPERVILLE_PROVIDER_VOICE_ID` | Optional voice id for Naperville. Never commit the value. |
+
+Copy `.env.example` to `.env` locally. `.env` is gitignored.
 
 ## The two hard rules (reject the cut if either fails)
 

@@ -1,0 +1,21 @@
+{
+  "entity_id": "naperville",
+  "mode": "draft",
+  "preset": "9:16",
+  "template_id": "offer_consult",
+  "script": "The visit starts with a real conversation. A licensed provider at Naperville Health & Wellness Clinic builds the hour around your goals. Book your free consultation.",
+  "captions": ["A real conversation", "Book your free consultation"],
+  "on_screen_text": ["Naperville Health & Wellness Clinic"],
+  "topics": ["consult"],
+  "targeting": {
+    "age_min": 18,
+    "countries": ["US"],
+    "note": "Target people 18 and older."
+  },
+  "beats": [
+    {"id": "hook", "start": 0.0, "end": 1.6, "text": "The visit starts with a real conversation."},
+    {"id": "offer", "start": 1.6, "end": 3.2, "text": "A licensed provider is in the room."},
+    {"id": "consult", "start": 3.2, "end": 5.0, "text": "The hour is built around your goals."},
+    {"id": "cta", "start": 5.0, "end": 6.5, "text": "Book your free consultation."}
+  ]
+}

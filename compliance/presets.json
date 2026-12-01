@@ -1,0 +1,53 @@
+{
+  "_how_to_edit": "Frame sizes for Meta placements. safe_top and safe_bottom are the share of the frame where captions must not sit. 9:16 uses the studio's Meta Reels margins: top about 14 percent, bottom about 20 percent. Video bitrates are studio delivery targets (H.264 High, AAC). They are not a number quoted from a Meta bitrate cap.",
+  "_reviewed": "2026-12-01",
+  "presets": {
+    "9:16": {
+      "label": "Reels and Stories",
+      "width": 1080,
+      "height": 1920,
+      "safe_top": 0.14,
+      "safe_bottom": 0.20,
+      "video_bitrate": "8000k",
+      "maxrate": "12000k",
+      "bufsize": "16000k",
+      "audio_bitrate": "192k"
+    },
+    "4:5": {
+      "label": "Feed",
+      "width": 1080,
+      "height": 1350,
+      "safe_top": 0.08,
+      "safe_bottom": 0.12,
+      "video_bitrate": "6500k",
+      "maxrate": "10000k",
+      "bufsize": "13000k",
+      "audio_bitrate": "192k"
+    },
+    "1:1": {
+      "label": "Square feed",
+      "width": 1080,
+      "height": 1080,
+      "safe_top": 0.06,
+      "safe_bottom": 0.10,
+      "video_bitrate": "5000k",
+      "maxrate": "8000k",
+      "bufsize": "10000k",
+      "audio_bitrate": "192k"
+    }
+  },
+  "audio": {
+    "integrated_lufs": -14,
+    "true_peak_dbtp": -1.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "aac"
+  },
+  "video": {
+    "codec": "libx264",
+    "profile": "high",
+    "pix_fmt": "yuv420p",
+    "fps": 30,
+    "crossfade_seconds": 0.12
+  }
+}

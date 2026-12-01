@@ -1,0 +1,54 @@
+name: studio
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tools and the fonts the existing scripts look up
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          sudo mkdir -p "/System/Library/Fonts/Supplemental"
+          sudo cp /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf "/System/Library/Fonts/Avenir Next.ttc"
+          sudo cp /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
+          sudo cp /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf "/System/Library/Fonts/Apple Symbols.ttf"
+      - name: Python packages used by the tests
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "pillow>=10.4" "numpy>=1.24" "opencv-python-headless==4.10.*" pytest
+      - name: Tests, including the original render on a sample
+        run: python -m pytest -q
+
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: gitleaks
+        run: |
+          curl -sSfL -o /tmp/gitleaks.tar.gz https://github.com/gitleaks/gitleaks/releases/download/v8.24.2/gitleaks_8.24.2_linux_x64.tar.gz
+          tar -xzf /tmp/gitleaks.tar.gz -C /tmp gitleaks
+          /tmp/gitleaks detect --source . --redact --no-banner --config .gitleaks.toml
+
+  dependencies:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: pip-audit
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y python3-venv
+          python -m pip install pip-audit
+          python -m pip_audit -r requirements.txt
