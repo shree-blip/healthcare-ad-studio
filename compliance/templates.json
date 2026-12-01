@@ -1,0 +1,29 @@
+{
+  "_how_to_edit": "These are the ad structures the QA score understands. required_beats must match the beat ids in the creative. hook_end_max is how late the hook may finish, in seconds.",
+  "templates": [
+    {
+      "id": "hook_problem_solution_cta",
+      "name": "Hook, problem, solution, ask",
+      "plain": "Open on a sharp line in the first two seconds, name the frustration without talking about the viewer's body, show the visit, then ask them to book.",
+      "required_beats": ["hook", "problem", "solution", "cta"],
+      "hook_end_max": 2.0,
+      "requires_testimonial_disclaimer": false
+    },
+    {
+      "id": "testimonial_disclaimer",
+      "name": "Testimonial with a typical-results line",
+      "plain": "A real patient's story only works with a line that says what a typical result is. 'Results may vary' by itself does not pass.",
+      "required_beats": ["hook", "story", "disclaimer", "cta"],
+      "hook_end_max": 2.0,
+      "requires_testimonial_disclaimer": true
+    },
+    {
+      "id": "offer_consult",
+      "name": "Consult offer",
+      "plain": "Lead with the visit, say what happens in the room, and end on the booking. No countdown pressure and no promised pounds.",
+      "required_beats": ["hook", "offer", "consult", "cta"],
+      "hook_end_max": 2.0,
+      "requires_testimonial_disclaimer": false
+    }
+  ]
+}

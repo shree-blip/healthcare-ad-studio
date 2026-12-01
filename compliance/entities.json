@@ -1,0 +1,158 @@
+{
+  "_how_to_edit": "One block per clinic. The ad may only use that clinic's logo, phone, and name. legitscript_certified switches the prescription-drug wording. Leave meta authorization as a reminder in the report; the checker still requires the disclaimer, 18+, and an allowed country before a drug name can pass. Do not paste voice ids or passwords in this file. Put voice ids in environment variables named here.",
+  "_reviewed": "2026-12-01",
+  "clinics": [
+    {
+      "id": "ihwc",
+      "ready": true,
+      "name": "Irving Health & Wellness Clinic",
+      "short_name": "IHWC",
+      "kind": "medspa",
+      "city": "Irving",
+      "state": "TX",
+      "website": "https://irvingwellnessclinic.com",
+      "phone": "(972) 891-8650",
+      "phone_source": "Listed on Focus Health's public Irving clinic page and the 11 Aug 2026 press release. The clinic's own site did not load during this check.",
+      "address": "8200 N MacArthur Blvd, Suite 100, Irving, TX 75063",
+      "address_source": "Same public pages as the phone. Confirm on irvingwellnessclinic.com before you put the street address on screen.",
+      "cta": "Book Your Free Consultation",
+      "cta_verified": false,
+      "cta_note": "Stand-in line until someone confirms the exact button on irvingwellnessclinic.com.",
+      "logo_lockup_png": "assets/clinics/ihwc/logo.png",
+      "logo_note": "Leaf logo only, as a clean transparent PNG in this slot. Never the Focus Health ribbon and never a circular FH badge. The leaf mark was described by the studio owner. This environment could not open the live site to look at the file.",
+      "colors_verified": false,
+      "colors_note": "Stand-in greens. The live site did not load on 1 Dec 2026, so these are not confirmed brand colors. Replace them from the leaf logo before you export a real ad.",
+      "colors": {
+        "green": [30, 92, 58],
+        "gold": [201, 162, 74],
+        "ink": [24, 40, 32],
+        "bg": [247, 245, 239]
+      },
+      "services": [
+        "Medical weight loss",
+        "Semaglutide",
+        "Tirzepatide",
+        "Hormone therapy",
+        "Botox",
+        "Dermal fillers",
+        "Microneedling",
+        "IV therapy",
+        "Wellness coaching",
+        "Body contouring",
+        "Lab testing"
+      ],
+      "services_source": "Focus Health facility page and the 11 Aug 2026 press release. Secondary sources. Confirm on the clinic site before you name a service in an ad.",
+      "allowed_claims": [
+        "Medical weight-loss visits in Irving",
+        "A licensed provider at the visit",
+        "Book a consultation",
+        "Care at Irving Health & Wellness Clinic"
+      ],
+      "legitscript_certified": true,
+      "certification_scope": "unverified",
+      "certification_scope_verified": false,
+      "legitscript_evidence_url": "https://www.legitscript.com/websites/?checker_keywords=irvingwellnessclinic.com",
+      "legitscript_evidence_note": "The studio owner says the Irving footer shows LegitScript. On 1 Dec 2026 this environment could not load https://irvingwellnessclinic.com/ (the request returned 403, then 502), so the seal image and the live checker sentence were not read here. Program type (telemedicine, pharmacy, or both) is unverified. LegitScript says the checker, not a remembered seal, is the status of record.",
+      "meta_rx_authorization": "unverified",
+      "voice_profiles": [
+        {
+          "id": "provider",
+          "label": "Licensed provider at Irving (clinic's own voice)",
+          "voice_id_env": "IHWC_PROVIDER_VOICE_ID",
+          "consent_on_file": false,
+          "notes": "Natural pace only. Put the voice id in IHWC_PROVIDER_VOICE_ID. Do not paste it here. The person needs written consent before you generate audio."
+        }
+      ],
+      "forbidden_brands": [
+        "Naperville Health",
+        "ER of Irving",
+        "ER of White Rock",
+        "ER of Lufkin",
+        "Focus Health"
+      ],
+      "partner_names_warn": []
+    },
+    {
+      "id": "naperville",
+      "ready": true,
+      "name": "Naperville Health & Wellness Clinic",
+      "short_name": "Naperville",
+      "kind": "medspa",
+      "city": "Naperville",
+      "state": "IL",
+      "website": "https://www.napervillehwclinic.com",
+      "phone": "(877) 885-8784",
+      "phone_source": "Read on https://www.napervillehwclinic.com/ on 1 Dec 2026.",
+      "address": "2272 95th St STE 100, Naperville, IL 60564",
+      "address_source": "Read on the clinic homepage on 1 Dec 2026.",
+      "cta": "Book Free Consultation",
+      "cta_verified": true,
+      "cta_note": "Nav label on the clinic homepage on 1 Dec 2026.",
+      "logo_lockup_png": "assets/clinics/naperville/logo.png",
+      "logo_note": "The homepage serves its own mark as naperville-logo. Drop a clean transparent PNG of that mark in this slot. Do not use partner marks that also appear on the site: Styku, Cartessa, HOCATT, Sinclair, or BioPro.",
+      "colors_verified": true,
+      "colors_note": "Taken from the homepage stylesheet on 1 Dec 2026.",
+      "colors": {
+        "green": [44, 126, 169],
+        "gold": [212, 160, 23],
+        "ink": [20, 23, 30],
+        "bg": [255, 255, 255]
+      },
+      "services": [
+        "IV therapy",
+        "Medical weight loss",
+        "Semaglutide",
+        "Tirzepatide",
+        "Laser skin rejuvenation",
+        "Acne scar and stretch mark treatment",
+        "Hyperpigmentation treatment",
+        "Vascular and skin correction",
+        "Laser body contouring",
+        "Botox",
+        "Dermal fillers",
+        "Laser hair removal",
+        "Lip plumping",
+        "Wellness coaching",
+        "Urgent care",
+        "HOCATT therapy",
+        "Lab testing"
+      ],
+      "services_source": "Service list in the homepage footer on https://www.napervillehwclinic.com/ on 1 Dec 2026. The page also names Mounjaro and Zepbound beside tirzepatide. Do not treat a brand name as a claim that a compounded medicine is that brand.",
+      "allowed_claims": [
+        "Book a free consultation",
+        "A licensed provider at the visit",
+        "IV hydration at the Naperville clinic",
+        "Medical weight-loss visits in Naperville",
+        "Care at Naperville Health & Wellness Clinic"
+      ],
+      "do_not_reuse_from_site": [
+        "Do not turn homepage patient quotes into ads. On 1 Dec 2026 the site showed a weight-loss story with a pound amount and a short timeframe, and a results headline. Those need a substantiated typical-results line or they stay off the ad.",
+        "A dated percent-off promotion was on the homepage. Confirm it is still real before you mention a price or a discount. It is not stored here as an allowed claim."
+      ],
+      "legitscript_certified": true,
+      "certification_scope": "unverified",
+      "certification_scope_verified": false,
+      "legitscript_evidence_url": "https://www.legitscript.com/websites/?checker_keywords=napervillehwclinic.com",
+      "legitscript_seal_image": "https://static.legitscript.com/seals/35036201.png",
+      "legitscript_evidence_note": "On 1 Dec 2026 the live footer at https://www.napervillehwclinic.com/ included LegitScript's published seal embed: a link to the checker URL above, title 'Verify LegitScript Approval for www.napervillehwclinic.com', and an image hosted at static.legitscript.com/seals/35036201.png. The checker page is an interactive form and did not return a status sentence from this environment, so the program type and the live status text are unverified. LegitScript's own seal article (17 Sep 2026) says a seal image can be out of date and the checker is the status of record.",
+      "meta_rx_authorization": "unverified",
+      "voice_profiles": [
+        {
+          "id": "provider",
+          "label": "Licensed provider at Naperville (clinic's own voice)",
+          "voice_id_env": "NAPERVILLE_PROVIDER_VOICE_ID",
+          "consent_on_file": false,
+          "notes": "Natural pace only. Put the voice id in NAPERVILLE_PROVIDER_VOICE_ID. Do not paste it here. The person needs written consent before you generate audio."
+        }
+      ],
+      "forbidden_brands": [
+        "Irving Health",
+        "ER of Irving",
+        "ER of White Rock",
+        "ER of Lufkin",
+        "Focus Health"
+      ],
+      "partner_names_warn": ["Styku", "Cartessa", "HOCATT", "Sinclair", "BioPro"]
+    }
+  ]
+}

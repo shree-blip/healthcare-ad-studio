@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Clinic ad studio</title>
+  <link rel="stylesheet" href="/static/styles.css?v=2" />
+</head>
+<body>
+  <header class="top">
+    <p class="eyebrow">Focus Health clinics · paid social</p>
+    <h1>Clinic ad studio</h1>
+    <p class="lede">Check a script before it becomes a video. Irving and Naperville each keep their own logo, voice, and rules.</p>
+  </header>
+
+  <main id="app">
+    <section id="login" class="panel">
+      <h2>Team sign-in</h2>
+      <p>Use the password your lead put in the studio’s settings. It is not written in this project.</p>
+      <form id="login-form">
+        <label class="visually-hidden" for="username">Name</label>
+        <input class="visually-hidden" id="username" name="username" type="text" autocomplete="username" value="studio" />
+        <label for="password">Team password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required />
+        <button type="submit">Open the studio</button>
+        <p id="login-error" class="error" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="desk" hidden>
+      <ol class="steps" aria-label="Progress">
+        <li id="step-clinic" aria-current="step">1. Clinic</li>
+        <li id="step-footage">2. Footage</li>
+        <li id="step-voice">3. Voice</li>
+        <li id="step-words">4. Words</li>
+      </ol>
+
+      <div class="layout">
+        <section class="panel" id="clinic-panel">
+          <h2>Which clinic is this ad for?</h2>
+          <p>An ad can only wear that clinic’s name and logo. The other location stays out of the frame.</p>
+          <div id="clinic-cards" class="cards"></div>
+          <article id="clinic-detail" class="detail" hidden></article>
+        </section>
+
+        <section class="panel" id="footage-panel">
+          <h2>Use this clinic’s own footage</h2>
+          <p>Upload is recorded as a file name only. The video stays on your computer. Or paste a Dropbox, Drive, OneDrive, or Box link. Stock libraries are rejected.</p>
+          <form id="footage-form">
+            <fieldset>
+              <legend>Where is the footage?</legend>
+              <label class="choice"><input type="radio" name="kind" value="upload" checked /> A file we already shot</label>
+              <label class="choice"><input type="radio" name="kind" value="link" /> A Dropbox or Drive link</label>
+            </fieldset>
+            <label for="footage-source">What kind of picture is it?</label>
+            <select id="footage-source">
+              <option value="clinic_archive">Footage the clinic already has</option>
+              <option value="clinic_shoot">A new shoot for this clinic</option>
+              <option value="ai_generated">An AI shot made for this ad, not stock</option>
+            </select>
+            <label for="footage-value" id="footage-label">File name</label>
+            <input id="footage-value" type="text" placeholder="consult-room.mp4" required />
+            <button type="submit">Save footage</button>
+            <p id="footage-note" class="note"></p>
+          </form>
+        </section>
+
+        <section class="panel" id="voice-panel">
+          <h2>Which voice should we generate?</h2>
+          <p>Pick this clinic’s saved profile, or name a clean reference recording for a clone. Nothing renders until you answer, and nothing here uses a stock voice.</p>
+          <form id="voice-form">
+            <fieldset>
+              <legend>Voice source</legend>
+              <label class="choice"><input type="radio" name="voice-mode" value="profile" checked /> Saved profile</label>
+              <label class="choice"><input type="radio" name="voice-mode" value="reference" /> Reference recording</label>
+            </fieldset>
+            <label for="voice-profile">Profile</label>
+            <select id="voice-profile"></select>
+            <label for="voice-file">Reference file name</label>
+            <input id="voice-file" type="text" placeholder="provider-read.wav" disabled />
+            <label class="choice"><input id="consent" type="checkbox" /> I have written consent from this person. Natural pace only.</label>
+            <button type="submit">Save voice</button>
+            <p id="voice-note" class="note"></p>
+          </form>
+        </section>
+
+        <section class="panel" id="words-panel">
+          <h2>Write the ad, then check it</h2>
+          <label for="template">Structure</label>
+          <select id="template"></select>
+          <p id="template-plain" class="note"></p>
+          <label for="script">Script, captions, and on-screen words</label>
+          <textarea id="script" rows="8" placeholder="The visit starts with a real conversation."></textarea>
+          <div class="row">
+            <button type="button" id="check">Check the words</button>
+            <button type="button" id="preflight" disabled>Review for export</button>
+          </div>
+          <p class="fine">The original render command is unchanged. This page only warns. It does not render, and it does not stop a render that is already working for the team. Footage and voice have to be filled in before this review can be marked ready.</p>
+          <div id="report" class="report" aria-live="polite"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="foot">This check is a studio gate, not a lawyer’s sign-off. Policies change. A person still watches the cut.</footer>
+  <script src="/static/app.js?v=2"></script>
+</body>
+</html>

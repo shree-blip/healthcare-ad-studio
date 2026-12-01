@@ -63,5 +63,5 @@ if __name__=="__main__":
         # chip
         d.rounded_rectangle([cx-55,cy-55,cx+55,cy+55],radius=24,fill=(0,48,18,255))
         draw_icon(d,n,cx,cy,70,(255,255,255))
-    im.save("/private/tmp/claude-501/-Users-focus-Desktop-App-FullStack-Video-Editing/138f4224-60f6-4f15-b6fb-4a30d309472d/scratchpad/icon_test.png")
+    im.save("icon_test.png")
     print("wrote icon_test.png")

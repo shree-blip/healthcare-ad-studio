@@ -1,0 +1,261 @@
+{
+  "_how_to_edit": "This is the rule book the export check reads. Add a banned phrase to the list that matches it, save, and run: python3 scripts/compliance_gate.py examples/creative.example.json. You do not need to edit Python to add a phrase. Keys that start with _ are notes and are not rules. This is a studio check, not legal advice.",
+  "_reviewed": "2026-12-01",
+  "personal_attributes": {
+    "_note": "Meta's personal-attributes rule: do not tie you/your to a health condition or a body trait. Phrases in mask_phrases are allowed (for example 'book your consultation') and are hidden before the check runs.",
+    "window_words": 5,
+    "mask_phrases": [
+      "book your",
+      "your free",
+      "your consultation",
+      "your consult",
+      "your visit",
+      "your appointment",
+      "your provider",
+      "your plan",
+      "your goals",
+      "your clinic",
+      "your team",
+      "your care",
+      "your call",
+      "your questions",
+      "your journey",
+      "your first visit",
+      "your first appointment",
+      "weight loss",
+      "weight-loss",
+      "medical weight",
+      "hormone therapy",
+      "hormone replacement",
+      "fat loss"
+    ],
+    "conditions": [
+      "overweight",
+      "obese",
+      "obesity",
+      "belly",
+      "wrinkle",
+      "wrinkles",
+      "acne",
+      "diabetes",
+      "diabetic",
+      "prediabetes",
+      "hypertension",
+      "depression",
+      "anxiety",
+      "erectile",
+      "infertility",
+      "psoriasis",
+      "herpes",
+      "cancer",
+      "thyroid",
+      "fat",
+      "weight",
+      "hormones",
+      "hormone"
+    ]
+  },
+  "body_shame_phrases": [
+    "stubborn fat",
+    "stubborn belly",
+    "problem area",
+    "problem areas",
+    "hate your body",
+    "hate the way you look",
+    "too fat",
+    "flabby",
+    "muffin top",
+    "love handles",
+    "embarrassed by your",
+    "ugly wrinkles",
+    "disgusting"
+  ],
+  "before_after_phrases": [
+    "before and after",
+    "before & after",
+    "before/after",
+    "side by side",
+    "side-by-side"
+  ],
+  "guarantee_phrases": [
+    "guarantee",
+    "guaranteed",
+    "risk-free",
+    "risk free",
+    "no risk",
+    "miracle",
+    "will lose",
+    "sure to lose",
+    "sure to work"
+  ],
+  "cure_phrases": [
+    "cure",
+    "cures",
+    "cured"
+  ],
+  "unrealistic_phrases": [
+    "overnight",
+    "no diet",
+    "without exercise",
+    "without diet",
+    "effortless weight",
+    "pounds in",
+    "lbs in",
+    "lost 20",
+    "lost 15",
+    "lost 10"
+  ],
+  "fda_safe": {
+    "_note": "Unqualified 'FDA-approved' and 'safe' next to a treatment are blocked. A denial such as 'not FDA-approved' is allowed.",
+    "treatment_words": [
+      "treatment",
+      "medication",
+      "medicine",
+      "drug",
+      "injection",
+      "procedure",
+      "semaglutide",
+      "tirzepatide",
+      "botox",
+      "filler",
+      "fillers",
+      "hormone",
+      "compounded",
+      "glp-1",
+      "glp1"
+    ]
+  },
+  "rx_drug_names": [
+    "semaglutide",
+    "tirzepatide",
+    "ozempic",
+    "wegovy",
+    "mounjaro",
+    "zepbound",
+    "botox"
+  ],
+  "rx_brand_equivalence_phrases": [
+    "same as ozempic",
+    "same as wegovy",
+    "same as mounjaro",
+    "same as zepbound",
+    "generic ozempic",
+    "generic wegovy",
+    "generic mounjaro",
+    "just like ozempic",
+    "just like wegovy",
+    "compounded ozempic",
+    "fda-approved semaglutide",
+    "fda approved semaglutide",
+    "fda-approved tirzepatide",
+    "fda approved tirzepatide"
+  ],
+  "rx_disclaimer_phrases": [
+    "consult a licensed",
+    "talk with a licensed provider",
+    "talk to a licensed provider",
+    "valid prescription",
+    "only if a licensed provider prescribes"
+  ],
+  "rx_allowed_countries": ["US", "CA", "NZ"],
+  "testimonial_triggers": [
+    "i lost",
+    "i gained",
+    "i weigh",
+    "changed my life",
+    "best decision i"
+  ],
+  "typical_results_phrases": [
+    "typical results",
+    "typical result",
+    "a typical patient",
+    "most patients see",
+    "average result"
+  ],
+  "weak_disclaimer_phrases": [
+    "results may vary",
+    "results not typical",
+    "not typical"
+  ],
+  "hipaa_phrases": [
+    "medical record",
+    "date of birth",
+    "patient name",
+    "patient id",
+    "patient's name",
+    "diagnosis:",
+    "mrn",
+    "social security"
+  ],
+  "topic_hints": {
+    "weight": ["weight", "glp-1", "glp1", "semaglutide", "tirzepatide", "ozempic", "wegovy", "mounjaro", "zepbound"],
+    "cosmetic": ["botox", "filler", "fillers", "wrinkle", "laser", "microneedling", "lip plump"],
+    "hormone": ["hrt", "hormone replacement", "hormone therapy", "bioidentical", "bio-identical", "growth hormone"]
+  },
+  "hrt_banned_phrases": [
+    "bioidentical",
+    "bio-identical",
+    "bio identical",
+    "pellet",
+    "pellets",
+    "oral",
+    "pill",
+    "pills",
+    "tablet",
+    "tablets",
+    "capsule",
+    "capsules"
+  ],
+  "hrt_banned_tokens": ["ZO"],
+  "stock_sources": ["stock", "stock_footage", "generic", "shutterstock", "getty", "istock", "pexels", "unsplash", "pixabay", "storyblocks", "envato"],
+  "allowed_footage_sources": ["clinic_shoot", "clinic_archive", "ai_generated"],
+  "footage_link_hosts": [
+    "dropbox.com",
+    "drive.google.com",
+    "docs.google.com",
+    "drive.usercontent.google.com",
+    "1drv.ms",
+    "onedrive.live.com",
+    "sharepoint.com",
+    "box.com"
+  ],
+  "stock_link_hosts": [
+    "shutterstock.com",
+    "gettyimages.com",
+    "istockphoto.com",
+    "pexels.com",
+    "unsplash.com",
+    "pixabay.com",
+    "storyblocks.com",
+    "envato.com",
+    "videezy.com",
+    "coverr.co",
+    "mixkit.co"
+  ],
+  "forbidden_logo_fragments": [
+    "focus-health",
+    "focus_health",
+    "focushealth",
+    "fh-badge",
+    "fh_badge",
+    "fh-ribbon",
+    "ribbon-logo",
+    "circular-fh"
+  ],
+  "forbidden_brand_phrases": [
+    "focus health",
+    "fh badge",
+    "focus health ribbon"
+  ],
+  "entity_term_bans": [
+    {
+      "entity_id": "er-of-white-rock",
+      "terms": ["botox"],
+      "message": "Never put Botox on ER of White Rock. That location does not advertise it. Use a different clinic profile, or take the word out."
+    }
+  ],
+  "logo_partner_fragments": {
+    "naperville": ["styku", "cartessa", "hocatt", "sinclair", "biopro", "focus"],
+    "ihwc": ["focus", "styku", "cartessa"]
+  }
+}
